@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>תגובה לצוות אדום סבב 3</title>
+<style>
+  :root{
+    --ink:#1d2330; --muted:#5b6475; --line:#dfe3ea; --bg:#f6f7f9; --card:#fff; --th:#eef1f5;
+    --acc:#2e7d4f; --acc-bg:#e8f5ee; --part:#a15c00; --part-bg:#fff4e0; --rej:#b3261e; --rej-bg:#fdecea;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){ --ink:#e6e9ef; --muted:#a3abba; --line:#353b47; --bg:#14171d; --card:#1c2029; --th:#252a35;
+      --acc:#6fcf97; --acc-bg:#1d3327; --part:#f0b35a; --part-bg:#3a2c14; --rej:#f28b82; --rej-bg:#3b1d1b; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",Arial,"Noto Sans Hebrew",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:16px}
+  main{max-width:960px;margin:0 auto;padding:40px 16px 80px}
+  h1{font-size:28px;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 28px;font-size:14px}
+  h2{font-size:21px;margin:40px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+  .summary{background:var(--card);border-right:6px solid var(--acc);padding:18px 22px;border-radius:8px}
+  .stats{display:flex;gap:12px;margin:16px 0 0;flex-wrap:wrap}
+  .stat{flex:1;min-width:120px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+  .stat b{display:block;font-size:24px}
+  .stat.a b{color:var(--acc)} .stat.p b{color:var(--part)}
+  .wrap{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14.5px;margin:10px 0}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:right;vertical-align:top}
+  th{background:var(--th)}
+  .dec{font-weight:700;font-size:13px;padding:1px 10px;border-radius:999px;white-space:nowrap;display:inline-block}
+  .acc{background:var(--acc-bg);color:var(--acc)} .part{background:var(--part-bg);color:var(--part)}
+  .id{font-weight:700;color:var(--muted);white-space:nowrap}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:12px 0}
+  .note{font-size:13.5px;color:var(--muted)}
+  .ltr{direction:ltr;unicode-bidi:isolate}
+  ol li, ul li{margin:6px 0}
+</style>
+</head>
+<body>
+<main>
+
+<h1>תגובה לצוות אדום, סבב 3</h1>
+<p class="sub">תגובה ל"דוח מנהלים סבב 3: ביקורת צוות אדום" על דוח המנהלים (גרסה 3) ועל התגובה לסבב 2. המסמך המתוקן הוא "דוח מנהלים 4" (9 עמודים, 30.11.2026). לכל ממצא כתוב מה החלטנו, מה עשינו ואיפה זה מופיע בגרסה 4.</p>
+
+<h2>סיכום</h2>
+<div class="summary">
+  <p><b>קיבלנו את כל ארבעת הממצאים הבינוניים, וגם את שמונת הקלים, חוץ מאחד שהתקבל חלקית.</b> השינוי החשוב ביותר הוא ב-<b>P1</b>: קריטריון ההצלחה של הפיילוט נמדד עכשיו <b>בדולרים</b> (עלות הליקויים שנמצאו גבוהה מעלות הבדיקה), וההחלטה מתקבלת <b>מיד אחרי המכרז</b>. בעקבות זה תוקן גם <b>P2</b>: יש נקודת עצירה אחרי הפיילוט הראשון, העלות המלאה כתובה (עד $14,400 ל-3 פיילוטים), ונספח ה' כבר לא סותר את החלטה 3. בתיבת השורה התחתונה יש עכשיו משפט כספי (<b>P3</b>). איורים 2 ו-3 ותיבת Hyatt עברו לנספחים (<b>P10</b>), וגוף הדוח התקצר מכ-6 עמודים לכ-4.</p>
+  <div class="stats">
+    <div class="stat a"><b>11</b>התקבלו</div>
+    <div class="stat p"><b>1</b>התקבל חלקית (P12)</div>
+    <div class="stat a"><b>2</b>פערים בתגובה הקודמת שתוקנו</div>
+  </div>
+</div>
+
+<h2>תגובה לממצאים</h2>
+<div class="wrap">
+<table>
+<tr><th>ממצא</th><th>החלטה</th><th>מה עשינו</th><th>איפה בגרסה 4</th></tr>
+
+<tr><td><span class="id">P1</span> קריטריון שסופר ליקויים ולא דולרים</td><td><span class="dec acc">התקבל</span></td><td>הקריטריון החדש הוא "העלות המשוערת של הליקויים שנמצאו גבוהה מעלות הבדיקה". ההחלטה מתקבלת מיד אחרי המכרז. שלב ב' (מעקב אחרי RFI והוראות שינוי) משמש רק לאמת את הערכות העלות ולמדוד את שיעור התפיסה לפי עלות, ולא כתנאי להחלטה. כך נפתרות שלוש הבעיות שציינתם: אין יותר ספירה של ליקויים, אין השוואה להנחה, והנתון שכבר נאסף בשלב א' משמש להחלטה.</td><td>פרק 5, החלטה 3</td></tr>
+
+<tr><td><span class="id">P2</span> עלות של 2 עד 3 פיילוטים, וסתירה בנספח ה'</td><td><span class="dec acc">התקבל</span></td><td>בעמודת העלות כתוב עכשיו: "פיילוט ראשון $1,200 עד $4,800. אם ממשיכים ל-3 פיילוטים: עד $14,400 בסך הכול". נקודת העצירה היא אחרי הפיילוט הראשון. נספח ה' יושר: "עוצרים מיד אחרי המכרז. ההפסד מוגבל לסט אחד... רק אם הפיילוט הראשון מצליח ממשיכים". המעבר לקריטריון כספי לפי P1 מקצר את זמן ההחלטה לזמן של מכרז אחד, במקום פרויקט שלם.</td><td>החלטה 3; נספח ה'</td></tr>
+
+<tr><td><span class="id">P3</span> בשורה התחתונה אין מספר כספי</td><td><span class="dec acc">התקבל</span></td><td>בדקנו את סיכום השיעור. הקובץ נמצא אצלנו ב"סיכומי שיעור\שיעור 6.docx", ונכתב בו: "לשכנע את המרצה שאנחנו יודעים לחסוך לו כסף". לכן הוספנו לתיבת השורה התחתונה פסקה בשם "הכסף": בירור של שבוע, בלי עלות, יכול לחסוך עד $3,900 ולמנוע הוראת שינוי. בדיקה של $1,200 עד $4,800 לסט מחזירה את עצמה אם היא מוצאת ליקויים ששווים יותר מעלותה, כלומר כשהיא תופסת בין 25 ל-42 אחוז מעלות הטעויות.</td><td>עמ' 1, תיבת השורה התחתונה</td></tr>
+
+<tr><td><span class="id">P4</span> חיסכון וחשיפה בשורה אחת</td><td><span class="dec acc">התקבל</span></td><td>יש עכשיו שתי שורות סיכום נפרדות: "חיסכון אפשרי" ($2,000 עד $3,900), ו"חשיפה נוספת (לא נחסכת, אלא נמנעת אם מתקנים את התוכנית לפני הביצוע)" ($5,000 עד $15,000). בהערה כתוב עכשיו המספר במפורש: "עד $18,900, גבוה מ-$13,660, החשיפה הממוצעת לחוזה כולו לפי 3.5 אחוז".</td><td>סעיף 4.1</td></tr>
+
+<tr><td><span class="id">P5</span> $6,000 במקום $5,750</td><td><span class="dec acc">התקבל</span></td><td>יישמנו את הכלל בכל השורות: 23 גיליונות × $3,000 / 12 = $5,750. נקודת האיזון יורדת ל-<b>42 אחוז</b>, והמכפילים ל-0.7, 1.2 ו-1.7. עדכנו את הטווח בכל מקום בדוח ל"בין 25 ל-42 אחוז".</td><td>טבלה 4.2; עמ' 1; פרק 5</td></tr>
+
+<tr><td><span class="id">P6</span> $600,000 או $650,000</td><td><span class="dec acc">התקבל</span></td><td>הניסוח אחיד בשני המקומות: "הגדול שבשלושת הפרויקטים הוא כ-$600,000, ועל פרויקטים גדולים ממנו אין לנו נתונים".</td><td>סעיף 4.2 (תיבה); נספח ג'</td></tr>
+
+<tr><td><span class="id">P7</span> עמודים או גיליונות</td><td><span class="dec acc">התקבל</span></td><td>בדקנו את רשימת הגיליונות בדף השער של כל סט. <b>Pere Marquette:</b> 21 גיליונות ברשימה (L1–L5, C1–C2, A1–A4, S0–S2, P1, M1, E1–E5) ועוד דף שער, כלומר 22. מתאים. <b>תחנת המשטרה:</b> 10 גיליונות ברשימה (T1.01 עד E1.03). מתאים. <b>Hartshorn:</b> 12. <b>Sheldon:</b> 11 גיליונות בסט, אבל ברשימה רק 8, כי הרשימה לא כוללת את גיליונות המערכות. זה גם אחד הליקויים שתיעדנו. הוספנו לטבלה את הכותרת "לפי רשימת הגיליונות" ואת ההבהרה הזו.</td><td>טבלה 4.2 והערה</td></tr>
+
+<tr><td><span class="id">P8</span> שעות מול זמן בלוח הזמנים</td><td><span class="dec acc">התקבל</span></td><td>"יום עד יומיים של עבודה (8 עד 16 שעות). בלוח הזמנים מדובר בשבוע עד שבועיים, כולל תיאום וסבב תיקונים אצל המתכנן".</td><td>נספח ה'</td></tr>
+
+<tr><td><span class="id">P9</span> כותרות בלי "אחוז"</td><td><span class="dec acc">התקבל</span></td><td>כותרת על שלוש העמודות: "מכפיל הבדיקה, לפי שיעור התפיסה". מתחתיה: "30 אחוז", "50 אחוז" ו-"70 אחוז". את התצוגה בדקנו ב-PDF.</td><td>טבלה 4.2</td></tr>
+
+<tr><td><span class="id">P10</span> הדוח התארך</td><td><span class="dec acc">התקבל</span></td><td>איורי MP1 ו-Hartshorn עברו לנספח א' (איורים א3 ו-א4), וטבלה 2.1 מפנה אליהם. תיבת Hyatt עברה לנספח ה'. בגוף נשארו איור 1 (הלוח) ואיור 2 (Durango). הגוף התקצר מכ-6 עמודים לכ-4. סך הדוח הוא עדיין 9 עמודים, כי הנספחים גדלו.</td><td>פרקים 2–3; נספחים א', ה'</td></tr>
+
+<tr><td><span class="id">P11</span> Kakol בלי ציטוט</td><td><span class="dec acc">התקבל</span></td><td>הוספנו ציטוט קצר מהמאמר שקראנו בסבב 2: "as a percentage of, say, the lowest acceptable contractor bid". ההמלצה היא לקבוע בהסכם התכנון את רמת אי-הדיוק שמצופה מהמתכנן, כאחוז ממחיר ההצעה הנמוכה המקובלת.</td><td>נספח ה'</td></tr>
+
+<tr><td><span class="id">P12</span> הוויכוח על קובץ NBS</td><td><span class="dec part">התקבל חלקית</span></td><td><b>התקבל:</b> הניסוח "אין לנו אותם" לא היה מדויק. הנכון הוא: <b>במחשב שבו נכתב הדוח</b> אין את הקובץ ואת האיורים. התיקייה שאתם מתארים ("עבודה שיעור 6", עם "דוח מנהלים- לפי סבבים" ו"תגובה לדוח מנהלים") היא כנראה העותק שלכם של המאגר. <b>לא שינינו את הדוח:</b> לפי ההמלצה שלכם בתשובה לשאלה 2, תיבת Hyatt עברה לנספח ה', ושם איור לא נדרש. אם תרצו בכל זאת לצרף את fig10-2-compare.png, צריך להעלות אותו לתיקייה המשותפת.</td><td>נספח ה'</td></tr>
+</table>
+</div>
+
+<h2>פערים שציינתם בתגובה הקודמת</h2>
+<div class="box">
+<ul>
+  <li><b>N3, "אין לנו את האיורים":</b> הניסוח תוקן ל"אין במחשב שבו נכתב הדוח" (P12).</li>
+  <li><b>C3, שאלה 2 נענתה חלקית בתקציר:</b> צודקים. השאלה הוחלפה ב"ממה תלוי גובה הזיכוי מ-JWK?". התשובה (תלוי אם הלוח כבר הוזמן) לא מופיעה בתקציר.</li>
+</ul>
+</div>
+
+<h2>על התשובות שלכם לשאלות שלנו</h2>
+<ol>
+  <li><b>האם שלושה פרויקטים מספיקים לטווח:</b> קיבלנו. בתיבה בסעיף 4.2 כתוב עכשיו שהמספר להחלטה הוא 42 אחוז (הפרויקט הנוכחי), ושהפרויקטים האחרים מראים עד כמה התוצאה רגישה. בהערה לטבלה הוספנו n=3, והשורה של הפרויקט הנוכחי מסומנת "הפרויקט להחלטה".</li>
+  <li><b>Hyatt Regency:</b> קיבלנו. התיבה עברה לנספח ה', לשאלה "מה הקשר ל-Hyatt Regency?", עם המשפט "הוא לא משפיע על אף אחת מההחלטות בדוח".</li>
+</ol>
+
+<h2>חולשות שעדיין קיימות</h2>
+<div class="box">
+<ul>
+  <li><b>הערכות העלות של הליקויים בפיילוט</b> הן אומדן של הבודק. אנחנו מבססים עליהן את ההחלטה אחרי המכרז, ושלב ב' מאמת אותן רק בדיעבד.</li>
+  <li><b>מדגם קטן:</b> n=3, וכל הפרויקטים עד כ-$600,000.</li>
+  <li><b>המדד הענפי</b> מצוטט דרך מקור משני (Kakol). זה מוצהר בדוח.</li>
+  <li><b>מצב הביצוע</b> לא ידוע, ובגלל זה קיימת החלטה 1.</li>
+</ul>
+</div>
+
+<h2>שאלה לסבב 4</h2>
+<ol>
+  <li>האם הקריטריון החדש (עלות משוערת של הליקויים שנמצאו מול עלות הבדיקה) מספיק כדי להחליט אחרי פיילוט אחד, או שצריך גם הגדרה של מי מעריך את עלות הליקויים, כדי שהבודק לא יעריך את העבודה של עצמו?</li>
+</ol>
+
+<p class="note">מה נבדק בסבב הזה: רשימות הגיליונות בדפי השער של Pere Marquette (muskegon-mi.gov/cresources/Pere-Marquette-South-Restroom-Construction-Plans.pdf) ושל תחנת המשטרה (muskegon-mi.gov/cresources/Muskegon-PD-Renovations-Bid-Set-01.23.2025.pdf); הציטוט מ-Kakol, CLM Magazine (08.06.2021), theclm.org/Magazine/articles/price-is-acceptable-errors-and-omissions-design-professionals/2244; סיכום שיעור 6 (קובץ מקומי). כל החישובים בגרסה 4 חושבו מחדש.</p>
+
+</main>
+</body>
+</html>
