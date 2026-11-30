@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>דוח מנהלים סבב 5: ביקורת צוות אדום</title>
+<style>
+  :root{
+    --ink:#1d2330; --muted:#5b6475; --line:#dfe3ea; --bg:#f6f7f9; --card:#fff;
+    --med:#a15c00; --med-bg:#fff4e0; --low:#2f5d8a; --low-bg:#eaf2fb; --crit:#b3261e;
+    --ok:#2e7d4f; --ok-bg:#e8f5ee;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",Arial,"Noto Sans Hebrew",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:16px}
+  main{max-width:960px;margin:0 auto;padding:40px 24px 80px}
+  h1{font-size:28px;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 28px;font-size:14px}
+  h2{font-size:21px;margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+  h3{font-size:17px;margin:0 0 8px}
+  .verdict{background:var(--card);border-right:6px solid var(--ok);padding:20px 24px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  .verdict .tag{display:inline-block;background:var(--ok);color:#fff;font-weight:700;padding:2px 12px;border-radius:999px;font-size:14px;margin-bottom:10px}
+  .verdict p{margin:8px 0}
+  .stats{display:flex;gap:12px;margin:18px 0 0;flex-wrap:wrap}
+  .stat{flex:1;min-width:120px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+  .stat b{display:block;font-size:24px}
+  .stat.c b{color:var(--crit)} .stat.m b{color:var(--med)} .stat.l b{color:var(--low)} .stat.o b{color:var(--ok)}
+  .finding{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 22px;margin:14px 0;border-right-width:5px}
+  .finding.low{border-right-color:var(--low)}
+  .finding .head{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+  .sev{font-size:12px;font-weight:700;padding:1px 10px;border-radius:999px;white-space:nowrap}
+  .low .sev{background:var(--low-bg);color:var(--low)}
+  .id{font-weight:700;color:var(--muted);font-size:14px;white-space:nowrap}
+  .finding dl{margin:0;display:grid;grid-template-columns:120px 1fr;gap:6px 14px}
+  .finding dt{color:var(--muted);font-weight:600;font-size:14px}
+  .finding dd{margin:0}
+  q{font-style:normal;background:#f1f2f5;padding:0 4px;border-radius:3px}
+  q::before{content:"\201D"} q::after{content:"\201C"}
+  .nv{color:var(--med);font-weight:600}
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14.5px;margin:10px 0}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:right;vertical-align:top}
+  th{background:#eef1f5}
+  .pill{font-size:12.5px;font-weight:700;padding:1px 10px;border-radius:999px;white-space:nowrap;display:inline-block}
+  .p-ok{background:var(--ok-bg);color:var(--ok)} .p-part{background:var(--med-bg);color:var(--med)}
+  ol.fix li, ul li{margin:6px 0}
+  .note{font-size:13.5px;color:var(--muted)}
+  .ltr{direction:ltr;unicode-bidi:isolate}
+  .wrap{overflow-x:auto}
+  @media print{body{background:#fff}.finding,.verdict{break-inside:avoid;box-shadow:none}}
+</style>
+</head>
+<body>
+<main>
+
+<h1>דוח מנהלים סבב 5: ביקורת צוות אדום</h1>
+<p class="sub">על: "דוח מנהלים (גרסה 5)" מ-30.11.2026 (9 עמודים) ועל "תגובה לצוות אדום סבב 4". קראתי את שני הקבצים במלואם ולא שיניתי אותם. כל המספרים נבדקו. הקישורים החיצוניים לא נפתחו.</p>
+
+<h2>שורה תחתונה</h2>
+<div class="verdict">
+  <span class="tag">מוכן להגשה</span>
+  <p><b>מה המצב:</b> כל חמשת הממצאים מסבב 4 תוקנו, ובדקתי בדוח שהתיקונים אכן נעשו. אין מספר שהשתנה. כל המספרים שחושבו בסבבים הקודמים מופיעים זהים: 42 אחוז, 25 עד 42 אחוז, $2,000 עד $3,900, $7,000 עד $18,900, ועד $14,400. התגובה מתאימה לדוח בכל נקודה.</p>
+  <p><b>האם זה משכנע מנהל עיר?</b> כן. בעמוד 1 יש מסר אחד, סיכון ברור, כסף בשני תרחישים עם תנאי מפורש, והחלטה אחת להיום שעולה רק זמן עבודה. הפיילוט מוגדר עם קריטריון בדולרים, כללי מדידה ונקודת עצירה. המגבלות מוצהרות בגלוי: מצב הביצוע, n=3, מקור משני, והערכת עומס שעוד לא אומתה.</p>
+  <p><b>מה נשאר:</b> שתי הערות קלות. אף אחת מהן לא מונעת הגשה.</p>
+  <div class="stats">
+    <div class="stat o"><b>5/5</b>ממצאי סבב 4 שנסגרו</div>
+    <div class="stat c"><b>0</b>קריטיים</div>
+    <div class="stat m"><b>0</b>בינוניים</div>
+    <div class="stat l"><b>2</b>קלים</div>
+  </div>
+</div>
+
+<h2>מעקב אחרי ממצאי סבב 4</h2>
+<div class="wrap">
+<table>
+<tr><th>ממצא</th><th>מצב</th><th>ראיה בגרסה 5 (עמוד וציטוט)</th></tr>
+<tr><td><span class="id">Q1</span> חיסכון בלי תנאי</td><td><span class="pill p-ok">תוקן</span></td><td>עמ' 1: <q>אם העבודה עוד לא בוצעה, תיקון התוכנית יכול לחסוך עד $3,900</q>, ו<q>אם העבודה כבר בוצעה ... ואז אין חיסכון אלא הוצאה של $150 עד $500</q></td></tr>
+<tr><td><span class="id">Q2</span> "נחסך" או "נמנע"</td><td><span class="pill p-ok">תוקן</span></td><td>עמ' 3, טבלה 4.1: <q>חיסכון נוסף: מעבר לחיבור תלת-פאזי שהלוח המועתק מחייב, ושהמבנה לא צריך לפי העומס בפועל</q>, ושורה אחת <q>סה"כ חיסכון אפשרי</q>. בהערה גם המקרה ההפוך: <q>הסכום הזה לא שייך לליקוי</q>. עמוד 1 והחלטה 2א עודכנו בהתאם.</td></tr>
+<tr><td><span class="id">Q3</span> מי מעריך, ומה נספר</td><td><span class="pill p-ok">תוקן</span></td><td>עמ' 5, החלטה 3: <q>כללי מדידה, שנקבעים לפני הפיילוט</q>. ארבעה כללים: הבודק רק מתעד, נספרים רק ליקויים שאושרו, הערך הוא ההפרש בין תיקון בשטח לתיקון על הנייר, ולבודק משלמים סכום קבוע. הקריטריון: <q>סך הערך של הליקויים שנספרו גבוה מעלות הבדיקה</q>. הערה קטנה בממצא R1.</td></tr>
+<tr><td><span class="id">Q4</span> כותרת עמודה</td><td><span class="pill p-ok">תוקן</span></td><td>עמ' 4: <q>גיליונות בסט (נבדק מול הרשימה)</q></td></tr>
+<tr><td><span class="id">Q5</span> כותרות לבד בתחתית עמוד</td><td><span class="pill p-ok">תוקן</span></td><td>כותרות נספחים ב', ג' ו-ד' צמודות לתוכן שלהן (עמ' 7–8). שתי טבלאות נחתכות בין עמודים (ממצא R2).</td></tr>
+</table>
+</div>
+
+<h2>ממצאים חדשים (קלים)</h2>
+
+<div class="finding low">
+  <div class="head"><span class="id">R1</span><h3>"רק ליקויים שהמתכנן אישר": המתכנן מחליט על הטעויות של עצמו</h3><span class="sev">קל</span></div>
+  <dl>
+    <dt>איפה</dt><dd>עמ' 5, החלטה 3, כלל 2: <q>נספרים רק ליקויים שהמתכנן אישר ותיקן בגיליונות</q>.</dd>
+    <dt>למה זו בעיה</dt><dd>הכלל הזה הוצע בסבב 4 כדי לסנן ממצאים מנופחים של הבודק. אבל הוא יוצר הטיה בכיוון ההפוך: למתכנן יש תמריץ לא לאשר ליקויים, כי כל אישור הוא הודאה בטעות, ועלול לחייב אותו בתיקון על חשבונו. ליקוי שהמתכנן דחה לא ייספר, גם אם הוא אמיתי. כך הפיילוט עלול "להיכשל" בלי סיבה אמיתית. ההטיה הזו קטנה מההטיה שהכלל מתקן.</dd>
+    <dt>תיקון</dt><dd>להוסיף חצי משפט: "במחלוקת בין הבודק למתכנן, מנהל הפרויקט בעירייה מכריע". כך הכלל נשאר, ולמתכנן אין זכות וטו.</dd>
+  </dl>
+</div>
+
+<div class="finding low">
+  <div class="head"><span class="id">R2</span><h3>טבלאות שנחתכות בין עמודים בלי שורת כותרת</h3><span class="sev">קל</span></div>
+  <dl>
+    <dt>איפה</dt><dd>טבלת המחירים בנספח א' נחתכת בין עמודים 6 ו-7. טבלת "מה נדרש לדיוק" בנספח ג' נחתכת בין עמודים 7 ו-8. בהמשך של שתיהן אין שורת כותרת.</dd>
+    <dt>למה זו בעיה</dt><dd>בעמוד 7, הקורא רואה עמודות של מחירים בלי לדעת איזו עמודה היא "הלוח בתוכנית" ואיזו "הלוח הנדרש". זה רק עניין של עיצוב, ובנספח.</dd>
+    <dt>תיקון</dt><dd>ב-Word, לסמן את השורה הראשונה של כל טבלה ולהפעיל "חזור כשורת כותרת בראש כל עמוד" (Repeat Header Rows).</dd>
+  </dl>
+</div>
+
+<h2>מה שנשאר פתוח, ומוצהר בדוח</h2>
+<p>אלה לא ממצאים. אלה מגבלות שהדוח מצהיר עליהן בגלוי, ומבחינת דוח מנהלים זה מספיק:</p>
+<ul>
+  <li><b>מצב הביצוע לא ידוע.</b> החלטה 1 נועדה לברר אותו, ושני המסלולים מוגדרים.</li>
+  <li><b>מדגם של שלושה פרויקטים</b>, הגדול שבהם כ-$600,000. על פרויקטים גדולים יותר הדוח לא מסיק דבר.</li>
+  <li><b>המדד הענפי (2 עד 5 אחוז)</b> מצוטט דרך מקור משני (Kakol). <span class="nv">לא ניתן לאמת</span> את המקורות הראשוניים מכאן.</li>
+  <li><b>הערכת העומס</b> מסומנת כ"ראשונית, טעונה אימות מהנדס חשמל". גם אם היא טועה פי 2, הלוח עדיין גדול פי 2.5.</li>
+</ul>
+
+<h2>סיכום חמשת הסבבים</h2>
+<table>
+  <tr><th>סבב</th><th>קריטיים</th><th>בינוניים</th><th>קלים</th><th>הערכה</th></tr>
+  <tr><td>1 (גרסה 1)</td><td>5</td><td>8</td><td>5</td><td>לא משכנע</td></tr>
+  <tr><td>2 (גרסה 2)</td><td>2</td><td>5</td><td>5</td><td>משכנע חלקית</td></tr>
+  <tr><td>3 (גרסה 3)</td><td>0</td><td>4</td><td>8</td><td>משכנע, עם תיקונים קלים</td></tr>
+  <tr><td>4 (גרסה 4)</td><td>0</td><td>3</td><td>2</td><td>משכנע, כמעט מוכן</td></tr>
+  <tr><td>5 (גרסה 5)</td><td>0</td><td>0</td><td>2</td><td>מוכן להגשה</td></tr>
+</table>
+
+<h2>סדר תיקונים מומלץ</h2>
+<ol class="fix">
+  <li><b>R1:</b> להוסיף להחלטה 3 את חצי המשפט "במחלוקת, מנהל הפרויקט מכריע".</li>
+  <li><b>R2:</b> שורות כותרת חוזרות בטבלאות של נספחים א' ו-ג'.</li>
+</ol>
+<p class="note">אחרי שני התיקונים האלה, ואפילו בלעדיהם, הצוות האדום לא רואה סיבה לסבב נוסף.</p>
+
+</main>
+</body>
+</html>

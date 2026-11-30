@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>דוח מנהלים סבב 4: ביקורת צוות אדום</title>
+<style>
+  :root{
+    --ink:#1d2330; --muted:#5b6475; --line:#dfe3ea; --bg:#f6f7f9; --card:#fff;
+    --crit:#b3261e; --crit-bg:#fdecea; --med:#a15c00; --med-bg:#fff4e0; --low:#2f5d8a; --low-bg:#eaf2fb;
+    --ok:#2e7d4f; --ok-bg:#e8f5ee;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",Arial,"Noto Sans Hebrew",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:16px}
+  main{max-width:960px;margin:0 auto;padding:40px 24px 80px}
+  h1{font-size:28px;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 28px;font-size:14px}
+  h2{font-size:21px;margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+  h3{font-size:17px;margin:0 0 8px}
+  .verdict{background:var(--card);border-right:6px solid var(--ok);padding:20px 24px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  .verdict .tag{display:inline-block;background:var(--ok);color:#fff;font-weight:700;padding:2px 12px;border-radius:999px;font-size:14px;margin-bottom:10px}
+  .verdict p{margin:8px 0}
+  .stats{display:flex;gap:12px;margin:18px 0 0;flex-wrap:wrap}
+  .stat{flex:1;min-width:120px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+  .stat b{display:block;font-size:24px}
+  .stat.c b{color:var(--crit)} .stat.m b{color:var(--med)} .stat.l b{color:var(--low)} .stat.o b{color:var(--ok)}
+  .finding{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 22px;margin:14px 0;border-right-width:5px}
+  .finding.med{border-right-color:var(--med)} .finding.low{border-right-color:var(--low)}
+  .finding .head{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+  .sev{font-size:12px;font-weight:700;padding:1px 10px;border-radius:999px;white-space:nowrap}
+  .med .sev{background:var(--med-bg);color:var(--med)} .low .sev{background:var(--low-bg);color:var(--low)}
+  .id{font-weight:700;color:var(--muted);font-size:14px;white-space:nowrap}
+  .finding dl{margin:0;display:grid;grid-template-columns:120px 1fr;gap:6px 14px}
+  .finding dt{color:var(--muted);font-weight:600;font-size:14px}
+  .finding dd{margin:0}
+  q{font-style:normal;background:#f1f2f5;padding:0 4px;border-radius:3px}
+  q::before{content:"\201D"} q::after{content:"\201C"}
+  .nv{color:var(--med);font-weight:600}
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14.5px;margin:10px 0}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:right;vertical-align:top}
+  th{background:#eef1f5}
+  td.num{direction:ltr;text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .okc{color:var(--ok);font-weight:700} .warn{color:var(--med);font-weight:700}
+  .pill{font-size:12.5px;font-weight:700;padding:1px 10px;border-radius:999px;white-space:nowrap;display:inline-block}
+  .p-ok{background:var(--ok-bg);color:var(--ok)} .p-part{background:var(--med-bg);color:var(--med)}
+  ol.fix li{margin:8px 0}
+  .note{font-size:13.5px;color:var(--muted)}
+  .ltr{direction:ltr;unicode-bidi:isolate}
+  .wrap{overflow-x:auto}
+  @media print{body{background:#fff}.finding,.verdict{break-inside:avoid;box-shadow:none}}
+</style>
+</head>
+<body>
+<main>
+
+<h1>דוח מנהלים סבב 4: ביקורת צוות אדום</h1>
+<p class="sub">על: "דוח מנהלים (גרסה 4)" מ-30.11.2026 (9 עמודים) ועל "תגובה לצוות אדום סבב 3". קראתי את שני הקבצים במלואם ולא שיניתי אותם. כל המספרים חושבו מחדש. מה שלא ניתן לאמת מתוך המסמכים מסומן כך. הקישורים החיצוניים לא נפתחו.</p>
+
+<h2>שורה תחתונה</h2>
+<div class="verdict">
+  <span class="tag">משכנע. כמעט מוכן להגשה</span>
+  <p><b>מה המצב:</b> כל 12 הממצאים של סבב 3 טופלו, ובדקתי בדוח שהתיקונים אכן נעשו. הקריטריון של הפיילוט נמדד עכשיו בדולרים, וההחלטה מתקבלת אחרי המכרז. העלות המלאה ונקודת העצירה כתובות, וגם המשפט הכספי מופיע בעמוד 1. כל המספרים נכונים. התגובה מתאימה לדוח בכל הנקודות שבדקתי. אין ממצאים קריטיים.</p>
+  <p><b>מה נשאר:</b> שלושה ממצאים בינוניים. (1) המשפט הכספי בעמוד 1 מבטיח חיסכון "עד $3,900", אבל זה נכון רק אם העבודה עוד לא בוצעה. (2) טבלה 4.1 קוראת לאותו סכום גם "לא נחסך" וגם "נמנע", ולכן הסכום "לכל היותר" שבעמוד 1 נמוך מדי. (3) לשאלה שלך מסבב 3: כן, צריך להגדיר מי מעריך את עלות הליקויים ומה בדיוק נספר. בלי זה, הקריטריון החדש של הפיילוט פתוח להטיה.</p>
+  <p><b>בשורה אחת:</b> מנהל עיר יכול לאשר את כל ארבע ההחלטות על סמך הדוח. שלושת התיקונים הם תיקוני ניסוח של משפט או שניים כל אחד.</p>
+  <div class="stats">
+    <div class="stat o"><b>12</b>ממצאי סבב 3 שנסגרו</div>
+    <div class="stat c"><b>0</b>קריטיים</div>
+    <div class="stat m"><b>3</b>בינוניים חדשים</div>
+    <div class="stat l"><b>2</b>קלים חדשים</div>
+  </div>
+</div>
+
+<h2>מעקב אחרי ממצאי סבב 3</h2>
+<div class="wrap">
+<table>
+<tr><th>ממצא</th><th>מצב</th><th>ראיה בגרסה 4 (עמוד וציטוט)</th><th>הערה</th></tr>
+<tr><td><span class="id">P1</span> קריטריון בדולרים</td><td><span class="pill p-ok">תוקן</span></td><td>עמ' 5, החלטה 3: <q>קריטריון הצלחה, בדולרים: העלות המשוערת של הליקויים שנמצאו גבוהה מעלות הבדיקה</q>, <q>שלב ב' לא משמש כתנאי להחלטה</q></td><td>תוקן. ראו ממצא Q3: מי מעריך את העלות.</td></tr>
+<tr><td><span class="id">P2</span> עלות ועצירה</td><td><span class="pill p-ok">תוקן</span></td><td>עמ' 5: <q>אם ממשיכים ל-3 פיילוטים: עד $14,400 בסך הכול</q>. נספח ה': <q>רק אם הפיילוט הראשון מצליח ממשיכים</q></td><td>תוקן. אין יותר סתירה עם נספח ה'.</td></tr>
+<tr><td><span class="id">P3</span> כסף בשורה התחתונה</td><td><span class="pill p-ok">תוקן</span></td><td>עמ' 1: <q>הכסף: בירור של שבוע, שעולה רק זמן עבודה, יכול לחסוך עד $3,900</q></td><td>תוקן. חסר בו תנאי (ממצא Q1).</td></tr>
+<tr><td><span class="id">P4</span> חיסכון וחשיפה</td><td><span class="pill p-ok">תוקן</span></td><td>עמ' 3: שתי שורות, <q>חיסכון אפשרי</q> ו<q>חשיפה נוספת</q>. בהערה: <q>(עד $18,900) גבוה מ-$13,660</q></td><td>תוקן, אבל השם של השורה השנייה סותר את עצמו (ממצא Q2).</td></tr>
+<tr><td><span class="id">P5</span> $5,750</td><td><span class="pill p-ok">תוקן</span></td><td>עמ' 4: <q>$5,750</q>, <q>42 אחוז</q>, והמכפילים 0.7, 1.2 ו-1.7</td><td>תוקן, ו-42 עודכן בכל הדוח.</td></tr>
+<tr><td><span class="id">P6</span> $600,000</td><td><span class="pill p-ok">תוקן</span></td><td>עמ' 4: <q>הגדול שבשלושת הפרויקטים הוא כ-$600,000</q>. גם נספח ג' זהה.</td><td>תוקן.</td></tr>
+<tr><td><span class="id">P7</span> עמודים או גיליונות</td><td><span class="pill p-ok">תוקן</span></td><td>עמ' 4: <q>מספר הגיליונות נבדק מול רשימת הגיליונות (Sheet Index)</q></td><td>תוקן. הערה קטנה על Sheldon בממצא Q4. <span class="nv">לא ניתן לאמת</span> את הספירות מכאן.</td></tr>
+<tr><td><span class="id">P8</span> שעות מול לוח זמנים</td><td><span class="pill p-ok">תוקן</span></td><td>נספח ה': <q>יום עד יומיים של עבודה (8 עד 16 שעות)</q></td><td>תוקן.</td></tr>
+<tr><td><span class="id">P9</span> "אחוז" בכותרות</td><td><span class="pill p-ok">תוקן</span></td><td>עמ' 4: <q>מכפיל הבדיקה, לפי שיעור התפיסה</q>, ומתחת <q>30 אחוז</q></td><td>תוקן.</td></tr>
+<tr><td><span class="id">P10</span> אורך</td><td><span class="pill p-ok">תוקן</span></td><td>איורים א3 ו-א4 ותיבת Hyatt הועברו לנספחים. הגוף בעמודים 1 עד 5.</td><td>הגוף התקצר. סך הכול עדיין 9 עמודים, כי הנספחים גדלו. זה מקובל.</td></tr>
+<tr><td><span class="id">P11</span> ציטוט מ-Kakol</td><td><span class="pill p-ok">תוקן</span></td><td>נספח ה': <q>as a percentage of, say, the lowest acceptable contractor bid</q></td><td>תוקן. <span class="nv">לא ניתן לאמת</span> את הציטוט בלי לפתוח את המאמר.</td></tr>
+<tr><td><span class="id">P12</span> NBS</td><td><span class="pill p-ok">נסגר</span></td><td>התגובה: <q>במחשב שבו נכתב הדוח</q></td><td>הניסוח מדויק עכשיו. אין צורך לשנות את הדוח. מבחינתי הנושא סגור.</td></tr>
+</table>
+</div>
+<p class="note">גם שני הפערים בתגובה הקודמת תוקנו: הניסוח לגבי NBS, ושאלה 2 בנספח ה', שהוחלפה ב<q>ממה תלוי גובה הזיכוי מ-JWK?</q>.</p>
+
+<h2>בדיקת חשבון בגרסה 4</h2>
+<table>
+  <tr><th>טענה</th><th>עמוד</th><th>חישוב חוזר</th><th>תוצאה</th></tr>
+  <tr><td>עלות בדיקה בפרויקט הנוכחי $5,750</td><td>4</td><td class="num">23/12 × 3,000 = 5,750</td><td class="okc">נכון</td></tr>
+  <tr><td>נקודת איזון 42 אחוז</td><td>1, 4</td><td class="num">5,750 / 13,660 = 42.1%</td><td class="okc">נכון</td></tr>
+  <tr><td>מכפילים 0.7 / 1.2 / 1.7</td><td>4</td><td class="num">4,098/5,750=0.71 ; 6,830/5,750=1.19 ; 9,562/5,750=1.66</td><td class="okc">נכון</td></tr>
+  <tr><td>משטרה ו-Pere Marquette (לא שונו)</td><td>4</td><td class="num">25% / 26% ; 1.2/2.0/2.8 ; 1.1/1.9/2.7</td><td class="okc">נכון</td></tr>
+  <tr><td>פיילוטים: עד $14,400</td><td>5, 9</td><td class="num">3 × 4,800 = 14,400</td><td class="okc">נכון</td></tr>
+  <tr><td>טבלה 4.1: חיסכון <span class="ltr">$2,000–$3,900</span>, חשיפה <span class="ltr">$5,000–$15,000</span>, עד $18,900</td><td>3</td><td class="num">3,900 + 15,000 = 18,900 &gt; 13,660</td><td class="okc">נכון</td></tr>
+</table>
+
+<h2>ממצאים חדשים: בינוניים</h2>
+
+<div class="finding med">
+  <div class="head"><span class="id">Q1</span><h3>המשפט הכספי בעמוד 1 מבטיח חיסכון בלי לציין את התנאי</h3><span class="sev">בינוני</span></div>
+  <dl>
+    <dt>איפה</dt><dd>עמ' 1, תיבת השורה התחתונה: <q>בירור של שבוע, שעולה רק זמן עבודה, יכול לחסוך עד $3,900 ולמנוע הוראת שינוי</q>. התנאי מופיע רק ברשימה שמתחת לתיבה: <q>אם העבודה עוד לא בוצעה</q>. ובשורת הסטטוס: <q>וגם לא מה הותקן בפועל</q>.</dd>
+    <dt>למה זו בעיה</dt><dd>הבירור עצמו לא חוסך כסף. החיסכון קיים רק במסלול 2א, כלומר אם העבודה עוד לא בוצעה. לפי הדוח עצמו, הפרויקט מופיע ברשימת פרויקטי הבנייה של 2026, והדוח נכתב בסוף נובמבר 2026. לכן סביר שהמסלול שיתממש הוא 2ב, ושם אין חיסכון אלא הוצאה של $150 עד $500. מנהל עיר שיקרא רק את התיבה יבין שיש חיסכון בטוח. אם יתברר שאין, זה יפגע באמינות של שאר הדוח.</dd>
+    <dt>תיקון</dt><dd>להוסיף תנאי של כמה מילים: "בירור של שבוע... <b>אם העבודה עוד לא בוצעה</b>, יכול לחסוך עד $3,900. אם היא בוצעה, הבירור מוודא שאין בעיית בטיחות ומאפשר לדרוש החזר מהמתכנן".</dd>
+  </dl>
+</div>
+
+<div class="finding med">
+  <div class="head"><span class="id">Q2</span><h3>"לא נחסכת, אלא נמנעת": אותו סכום מקבל שני שמות סותרים</h3><span class="sev">בינוני</span></div>
+  <dl>
+    <dt>איפה</dt><dd>עמ' 3, טבלה 4.1: <q>חשיפה נוספת (לא נחסכת, אלא נמנעת אם מתקנים את התוכנית לפני הביצוע)</q>, <span class="ltr">$5,000–$15,000</span>. עמ' 1: <q>$2,000 עד $3,900 לכל היותר</q>.</dd>
+    <dt>למה זו בעיה</dt><dd>אם המעבר לתלת-פאזי נגרם בגלל הלוח שהועתק, ותיקון התוכנית מונע אותו, אז זה חיסכון. בשביל מנהל, עלות שנמנעה היא כסף שנחסך. אם המעבר נדרש בלי קשר לטעות, זה בכלל לא חלק מעלות הליקוי. השורה בטבלה טוענת את שני הדברים בבת אחת. התוצאה: "לכל היותר $3,900" בעמוד 1 נמוך מדי בתרחיש התלת-פאזי. חלק מהבלבול נובע מהניסוח שלי בסבב 3 (P4), כשכתבתי ש"מעבר לתלת-פאזי לא נחסך אם הוא באמת נדרש". הכוונה שלי הייתה רק למקרה שבו הוא נדרש בלי קשר ללוח.</dd>
+    <dt>תיקון</dt><dd>לבחור פירוש אחד ולכתוב אותו במפורש. אם המעבר נגרם בגלל התוכנית: "חיסכון נוסף, אם התוכנית מחייבת מעבר לתלת-פאזי: $5,000 עד $15,000". ובעמוד 1: "עד $3,900, או עד $18,900 אם נדרש מעבר לתלת-פאזי". סוג החיבור כבר נבדק בהחלטה 1.</dd>
+  </dl>
+</div>
+
+<div class="finding med">
+  <div class="head"><span class="id">Q3</span><h3>מי מעריך את עלות הליקויים, ומה נספר (תשובה לשאלה שלך)</h3><span class="sev">בינוני</span></div>
+  <dl>
+    <dt>איפה</dt><dd>עמ' 5, החלטה 3: <q>תיעוד כל ליקוי שנמצא עם העלות המשוערת לתקן אותו בשטח</q>. התגובה, שאלה לסבב 4.</dd>
+    <dt>למה זו בעיה</dt><dd>(א) <b>ניגוד עניינים:</b> אם הבודק מעריך בעצמו כמה שווים הממצאים שלו, יש לו תמריץ לנפח אותם. זה ייקבע אם יוזמן לפיילוט הבא. (ב) <b>מה נספר:</b> עלות תיקון בשטח היא לא החיסכון. החיסכון הוא ההפרש בין עלות התיקון בשטח לעלות התיקון על הנייר, שקיימת גם היא. (ג) <b>מה היה נתפס בכל מקרה:</b> חלק מהליקויים הקבלן היה מגלה בשלב ההצעות ומעלה כ-RFI בעלות נמוכה. ספירה שלהם כחיסכון מלא מנפחת את התוצאה. בלי הגדרה, הפיילוט הראשון כמעט תמיד "יצליח".</dd>
+    <dt>תיקון</dt><dd>להוסיף להחלטה 3 שלושה כללים: (1) הבודק רק מתעד ליקויים. מי שמעריך את העלות הוא מנהל הפרויקט בעירייה, לפי טבלת מחירים שנקבעה לפני הפיילוט (למשל, עלות טיפוסית של הוראת שינוי לפי סוג). (2) נספרים רק ליקויים שהמתכנן אישר ותיקן בגיליונות. (3) הערך של כל ליקוי הוא עלות התיקון בשטח פחות עלות התיקון על הנייר. ליקוי קוסמטי נספר כאפס. בנוסף, לשלם לבודק סכום קבוע ולא לפי מספר הממצאים.</dd>
+  </dl>
+</div>
+
+<h2>ממצאים חדשים: קלים</h2>
+
+<div class="finding low">
+  <div class="head"><span class="id">Q4</span><h3>כותרת העמודה אומרת "לפי רשימת הגיליונות", אבל ב-Sheldon נספר לפי הסט</h3><span class="sev">קל</span></div>
+  <dl>
+    <dt>איפה</dt><dd>עמ' 4, טבלה 4.2: כותרת העמודה <q>גיליונות (לפי רשימת הגיליונות)</q>. בהערה: <q>ב-Sheldon מספר הגיליונות בסט (11) גדול מהרשימה (8)</q>.</dd>
+    <dt>למה זו בעיה</dt><dd>הבחירה לספור 11 נכונה, כי הרשימה עצמה שגויה. אבל הכותרת אומרת משהו אחר. לפי הכותרת, Sheldon ו-Hartshorn יחד הם 20 גיליונות ולא 23.</dd>
+    <dt>תיקון</dt><dd>לשנות את הכותרת ל"גיליונות בסט (נבדק מול הרשימה)".</dd>
+  </dl>
+</div>
+
+<div class="finding low">
+  <div class="head"><span class="id">Q5</span><h3>עימוד: כותרת לבד בתחתית עמוד, ועמוד ריק למחצה</h3><span class="sev">קל</span></div>
+  <dl>
+    <dt>איפה</dt><dd>עמ' 7: הכותרת <q>נספח ד': מקורות</q> נמצאת לבד בתחתית העמוד, והרשימה מתחילה בעמוד 8. עמוד 8 ריק ברובו. גם בעמוד 6 כותרת נספח ב' נשארה לבד בתחתית.</dd>
+    <dt>למה זו בעיה</dt><dd>זה רק עיצוב, אבל בגרסה להגשה זה נראה לא גמור.</dd>
+    <dt>תיקון</dt><dd>לפני יצוא ל-PDF, להגדיר את הכותרות ב-Word כ"שמור עם הפסקה הבאה" (Keep with next).</dd>
+  </dl>
+</div>
+
+<h2>תשובה לשאלה שבתגובה</h2>
+<p><b>האם הקריטריון החדש מספיק כדי להחליט אחרי פיילוט אחד, או שצריך להגדיר מי מעריך את העלות?</b> צריך להגדיר. הקריטריון נכון, אבל הוא מדויק רק כמו ההערכה שעליה הוא מבוסס. התיקון המוצע מופיע בממצא Q3: הבודק מתעד, מנהל הפרויקט מעריך לפי מחירון קבוע מראש, נספרים רק ליקויים שהמתכנן אישר, והערך הוא עלות התיקון בשטח פחות עלות התיקון על הנייר. עם הכללים האלה, פיילוט אחד מספיק כדי להחליט אם להמשיך. כדי לקבוע מדיניות קבועה, עדיין לא.</p>
+
+<h2>סדר תיקונים מומלץ</h2>
+<ol class="fix">
+  <li><b>Q1:</b> להוסיף לתיבה בעמוד 1 את התנאי "אם העבודה עוד לא בוצעה".</li>
+  <li><b>Q2:</b> להחליט אם המעבר לתלת-פאזי נחסך או לא, וליישר את טבלה 4.1 ואת עמוד 1.</li>
+  <li><b>Q3:</b> להוסיף להחלטה 3 את שלושת הכללים: מי מעריך, מה נספר, ואיך מחשבים את הערך.</li>
+  <li><b>Q4, Q5:</b> כותרת העמודה וכותרות שנשארו לבד בתחתית העמוד.</li>
+</ol>
+<p class="note">אחרי התיקונים האלה, מבחינת הצוות האדום הדוח מוכן להגשה. אין טעם בסבב נוסף אלא אם יתווסף תוכן חדש.</p>
+
+<p class="note">הביקורת מבוססת על שני הקבצים בלבד. הקישורים החיצוניים וסיכום שיעור 6 לא נקראו.</p>
+
+</main>
+</body>
+</html>
